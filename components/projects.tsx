@@ -7,6 +7,38 @@ import Image from "next/image"
 const projectsData = [
   {
     id: 1,
+    title: "ArogyaAI – AI-Powered Diet Assistant",
+    shortDesc: "A full-stack AI-powered nutrition platform for personalized meal planning, food tracking, and intelligent dietary insights.",
+    image: "/images/ArogyaAI.png",
+    description:
+      "A comprehensive AI-driven nutrition coaching application that enables personalized meal planning, real-time food tracking, AI-based dietary recommendations, and health analytics.",
+    problem:
+      "Users often struggle to maintain a healthy diet due to lack of personalized guidance, difficulty in tracking daily nutrition, and limited visibility into their eating habits. Existing solutions lack intelligent insights and seamless user experience.",
+    features: [
+      "Secure authentication with JWT and bcrypt",
+    "Personalized calorie and macronutrient calculation (BMR & TDEE)",
+    "AI-generated meal plans using OpenAI",
+    "Recipe integration and nutrition analysis via Spoonacular & Edamam APIs",
+    "Food logging through search, manual entry, and image recognition",
+    "AI-powered chatbot for personalized nutrition guidance",
+    "Real-time dashboard for tracking calories and macros",
+    "Weekly analytics, weight tracking, and progress visualization",
+    "Streak system and gamification with achievements",
+    "Location-based services for nearby restaurants and grocery stores"
+    ],
+    tech: ["React.js", "Express.js", "Node.js", "MongoDB", "OpenAI API",
+    "Edamam API",
+    "Spoonacular API",
+    "Clarifai API",
+    "Google Places API",
+    "Chart.js",
+    "Tailwind CSS"],
+    github: "https://github.com/Sudiksha-16/ArogyaAI-AI-Diet-Assistant",
+    demo: "#",
+    duration: "Jan 2026 – Mar 2026",
+  },
+  {
+    id: 2,
     title: "MeetNote – Intelligent Meeting Summarization System",
     shortDesc: "An AI-powered meeting intelligence platform that transforms meeting audio into structured summaries, action items, sentiment insights, and searchable AI-driven Q&A, enabling faster and clearer decision-making.",
     image: "/images/meetnote-project.png",
@@ -30,7 +62,7 @@ const projectsData = [
     duration: "Sep 2025 – Dec 2025",
   },
   {
-    id: 2,
+    id: 3,
     title: "Cricket LLM",
     shortDesc: "A domain-specific Large Language Model–powered platform for cricket analytics, conversational insights, match summaries, and player profiling, combining real-time data scraping with an interactive full-stack web experience.",
     image: "/images/cricket-llm-project.jpeg",
@@ -51,7 +83,7 @@ const projectsData = [
     duration: "Apr 2024 – Jun 2024",
   },
   {
-    id: 3,
+    id: 4,
     title: "Chest X-Ray Classifier",
     shortDesc: "A full-stack deep learning application that uses a custom-built Convolutional Neural Network implemented from scratch in NumPy to classify chest X-ray images as Normal or Pneumonia, with real-time predictions via a web interface.",
     image: "/images/chest-xray-project.jpg",
@@ -71,7 +103,7 @@ const projectsData = [
     duration: "Jul 2025",
   },
   {
-    id: 4,
+    id: 5,
     title: "NLP News Analyzer",
     shortDesc: "A full-stack NLP-based web application that performs real-time sentiment analysis and news category classification, enabling users to quickly understand the tone and context of news content through an intuitive interface.",
     image: "/images/news.png",
@@ -91,7 +123,7 @@ const projectsData = [
     duration: "Aug 2025",
   },
   {
-    id: 5,
+    id: 6,
     title: "TypeGo",
     shortDesc: "A full-stack typing speed test web application inspired by MonkeyType that helps users measure, track, and improve typing speed and accuracy through real-time feedback, score history, and competitive leaderboards.",
     image: "/images/type.png",
@@ -111,7 +143,7 @@ const projectsData = [
     duration: "Aug 2025 – Sep 2025",
   },
   {
-    id: 6,
+    id: 7,
     title: "Real Estate Marketplace",
     shortDesc: "A full-stack real estate marketplace application built using the MERN stack that enables users to search, list, and auction properties, providing a secure and interactive platform for buyers and sellers.",
     image: "/images/realestate.avif",
@@ -131,7 +163,7 @@ const projectsData = [
     duration: "Mar 2024 – Apr 2024",
   },
   {
-    id: 7,
+    id: 8,
     title: "Desktop Voice Assistant",
     shortDesc: "A Python-based desktop voice assistant that enables users to perform everyday tasks through voice commands, including information retrieval, media control, system actions, and language translation.",
     image: "/images/Desktop.jpg",

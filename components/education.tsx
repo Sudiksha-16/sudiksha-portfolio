@@ -61,7 +61,7 @@ export default function Education() {
                   <p className="text-foreground/80">
                     <span className="font-semibold">Expected Graduation:</span> June 2026
                   </p>
-                  <p className="text-accent font-semibold text-lg">CGPA: 8.5 / 10</p>
+                  <p className="text-accent font-semibold text-lg">CGPA: 8.6 / 10</p>
                 </div>
 
                 <div>

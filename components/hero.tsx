@@ -46,7 +46,7 @@ export default function Hero() {
               Sudiksha
             </span>
           </h1>
-          <p className="text-2xl md:text-3xl text-foreground/80 font-semibold">AI/ML & Full-Stack Developer</p>
+          <p className="text-2xl md:text-3xl text-foreground/80 font-semibold">Software Developer | AI/ML | Full-Stack</p>
         </div>
 
         {/* Intro text */}

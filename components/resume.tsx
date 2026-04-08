@@ -35,7 +35,7 @@ in full-stack development and intelligent systems.
 EDUCATION
 B.E. in Computer Science & Engineering (AI & ML)
 Keshav Memorial Institute of Technology
-CGPA: 8.5 / 10 | Expected June 2026
+CGPA: 8.6 / 10 | Expected June 2026
 
 TECHNICAL SKILLS
 Python, Java, JavaScript, React, Next.js, Node.js, AI/ML, MongoDB`}
